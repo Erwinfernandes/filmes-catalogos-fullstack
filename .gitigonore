@@ -1,0 +1,13 @@
+# Dependências gigantes que não devem ser versionadas
+**/node_modules
+
+# Variáveis de Ambiente (CHAVES SECRETAS/SENHAS DO BANCO DE DADOS)
+.env
+
+# Pastas de build/compilação geradas automaticamente
+dist
+build
+
+# Logs
+npm-debug.log*
+yarn-error.log*
